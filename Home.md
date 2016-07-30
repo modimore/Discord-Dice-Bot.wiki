@@ -9,8 +9,8 @@ For information on how to talk to the bot, using my instance of the bot, or runn
 - [Commands][commands]
 - [Roll Specification][roll spec]
 
-[commands]: https://github.com/modimore/Discord-Dice-Bot/blob/master/doc/commands.md
-[roll spec]: https://github.com/modimore/Discord-Dice-Bot/blob/master/doc/roll-spec.md
+[commands]: https://github.com/modimore/Discord-Dice-Bot/wiki/commands
+[roll spec]: https://github.com/modimore/Discord-Dice-Bot/wiki/roll-spec
 
 ## Setting up the bot (server administrators)
 - [Adding the bot to your server][your server]
@@ -22,8 +22,8 @@ For information on how to talk to the bot, using my instance of the bot, or runn
 - [Writing Extensions][soon]
 - [Contributing][soon]
 
-[run local]: https://github.com/modimore/Discord-Dice-Bot/blob/master/doc/running-locally.md
-[extensions]: https://github.com/modimore/Discord-Dice-Bot/blob/master/doc/extensions.md
-[contributing]: https://github.com/modimore/Discord-Dice-Bot/blob/master/contributing.md
+[run local]: https://github.com/modimore/Discord-Dice-Bot/wiki/running-locally
+[extensions]: https://github.com/modimore/Discord-Dice-Bot/wiki/extensions
+[contributing]: https://github.com/modimore/Discord-Dice-Bot/wiki/contributing
 
-[soon]: https://github.com/modimore/Discord-Dice-Bot/blob/master/doc/soon.md
+[soon]: https://github.com/modimore/Discord-Dice-Bot/wiki/soon.md
