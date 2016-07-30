@@ -6,7 +6,7 @@ Your instance may use a different command prefix, but *!* will be used in all ex
 ## !roll
 This is currently the only supported command. The command must be followed by a specification for what you are rolling, which is detailed on the [Roll Specification][roll-spec] page.
 
-[roll-spec]: https://github.com/modimore/Discord-Dice-Bot/blob/master/doc/roll-spec.md
+[roll-spec]: https://github.com/modimore/Discord-Dice-Bot/wiki/Roll-Specification
 
 Write your command to the bot as `!roll (spec)`. Here are some examples.
 
