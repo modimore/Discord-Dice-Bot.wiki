@@ -17,7 +17,7 @@ For information on how to talk to the bot, using my instance of the bot, or runn
 ## Setting up the bot (server administrators)
 - [Adding the bot to your server][your server]
 
-[your server]: https://github.com/modimore/Discord-Dice-Bot/blob/master/doc/your-server.md
+[your server]: https://github.com/modimore/Discord-Dice-Bot/wiki/Adding-to-your-server
 
 ## Running and Modifying the bot (programmers, server administrators)
 - [Running locally][run local]
