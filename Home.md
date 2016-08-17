@@ -21,7 +21,7 @@ For information on how to talk to the bot, using my instance of the bot, or runn
 
 ## Running and Modifying the bot (programmers, server administrators)
 - [Running locally][run local]
-- [Writing Extensions][extentsions]
+- [Writing Extensions][extensions]
 - [Contributing][contributing]
 
 [run local]: https://github.com/modimore/Discord-Dice-Bot/wiki/Running-Locally
